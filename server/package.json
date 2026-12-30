@@ -1,0 +1,21 @@
+{
+  "name": "swipedine-server",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "SwipeDine's server: accounts, friends, swipes, matches and chat, stored in MongoDB",
+  "scripts": {
+    "start": "node --env-file-if-exists=.env index.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20.19"
+  },
+  "dependencies": {
+    "express": "^5.3.0",
+    "express-rate-limit": "^8.7.6",
+    "mongodb": "^8.0.0",
+    "mongodb-memory-server-core": "^12.1.0",
+    "ws": "^8.23.4"
+  }
+}

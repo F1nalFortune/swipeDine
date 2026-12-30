@@ -1,0 +1,431 @@
+{
+ "761293456": {
+  "name": "Fratelli Market",
+  "facts": [
+   {
+    "fact": "Pulls its own fresh mozzarella by hand, several times a day",
+    "source": "http://www.fratellimarket.com/",
+    "kind": "official site"
+   },
+   {
+    "fact": "Sells ravioli, specialty pasta and Italian groceries",
+    "source": "http://www.fratellimarket.com/",
+    "kind": "official site"
+   }
+  ],
+  "picture": "A pair of hands stretches a long, glossy rope of fresh white mozzarella above a wide steel bowl of water, with a few finished round balls of cheese on a tray beside it.",
+  "colors": "deep teal background so the white cheese stands out",
+  "done": true
+ },
+ "1516629442": {
+  "name": "Fusaro's Deli",
+  "facts": [
+   {
+    "fact": "Italian deli with imported meats and cheeses",
+    "source": "http://www.fusaroitaliandeli.com/",
+    "kind": "official site"
+   },
+   {
+    "fact": "Family owned, and makes antipasto and cheese platters",
+    "source": "http://www.fusaroitaliandeli.com/",
+    "kind": "official site"
+   }
+  ],
+  "picture": "Seen from the customer's side of a tall glass deli case filled with wheels of cheese and cured meats, a counter worker feeds a large ham through a slicer while thin slices fold onto paper.",
+  "colors": "terracotta and dark green",
+  "done": true
+ },
+ "653375919": {
+  "name": "Giacomo's Italian Deli",
+  "facts": [
+   {
+    "fact": "The Giacomo sandwich: prosciutto, sopressata, Genoa salami, provolone, roasted peppers, fresh mozzarella and balsamic",
+    "source": "http://places.singleplatform.com/giacomos-italian-deli/menu",
+    "kind": "menu listing"
+   }
+  ],
+  "picture": "A very tall Italian sandwich being built on a cutting board, with clear stacked layers of cured meats, pale cheese and bright red roasted peppers, as one gloved hand lowers the top half of the roll toward it.",
+  "colors": "a plain solid burnt orange background, almost graphic",
+  "done": true
+ },
+ "947325554": {
+  "name": "L and G Italian Deli",
+  "facts": [
+   {
+    "fact": "Signature eggplant parmigiana with the deli's own sauce and homemade mozzarella",
+    "source": "https://places.singleplatform.com/l-and-g-italian-deli/menu?ref=google",
+    "kind": "menu listing"
+   }
+  ],
+  "picture": "A cook wearing thick oven mitts lifts a wide, bubbling pan of eggplant parmigiana out of a glowing oven, with steam curling up from the melted cheese and red sauce.",
+  "colors": "deep wine red shadows with bright orange highlights",
+  "done": true
+ },
+ "385796366": {
+  "name": "Enzo's Old Greenwich Deli",
+  "facts": [
+   {
+    "fact": "Its menu includes a Glazed Balsamic sandwich",
+    "source": "https://postmates.com/store/enzos-old-greenwich-deli/WaOUEeBOSWO7cpQonsXvkA",
+    "kind": "other listing"
+   },
+   {
+    "fact": "Describes itself as family-style, cozy and comfortable",
+    "source": "https://enzosoldgreenwichdeli.com",
+    "kind": "official site"
+   }
+  ],
+  "picture": "A thin ribbon of dark balsamic glaze pours from a small spoon over an open-faced sandwich on crusty bread, forming a glossy zigzag.",
+  "colors": "warm cream background with near-black glaze",
+  "done": true
+ },
+ "1694703277": {
+  "name": "All Italian American Gourmet Deli",
+  "facts": [
+   {
+    "fact": "Run by a father and son who are both chefs",
+    "source": "http://www.allitalianamericangourmetdeli.com/",
+    "kind": "official site"
+   },
+   {
+    "fact": "Serves daily hot specials and platters",
+    "source": "http://www.allitalianamericangourmetdeli.com/",
+    "kind": "official site"
+   }
+  ],
+  "picture": "Two cooks of different generations work side by side at one stove, the older one tasting sauce from a wooden spoon while the younger one shakes a pan.",
+  "colors": "forest green tiles and cream aprons",
+  "done": true
+ },
+ "63373520": {
+  "name": "Ron's Deli",
+  "facts": [
+   {
+    "fact": "At 725 Hope Street since 1994",
+    "source": "http://www.ronsdeli.net/",
+    "kind": "official site"
+   },
+   {
+    "fact": "The Hope Street panini: grilled chicken, fresh mozzarella, avocado, roasted red peppers and lettuce on a Portuguese roll",
+    "source": "http://www.ronsdeli.net/menu-1",
+    "kind": "official site"
+   }
+  ],
+  "picture": "A hot sandwich press opens to reveal a golden panini with crisp dark grill lines, melted cheese at the edges and slivers of green avocado and red pepper, steam escaping upward.",
+  "colors": "dark teal metal against burnt orange toast",
+  "done": true
+ },
+ "835554211": {
+  "name": "Pine Hill Deli & Grill",
+  "facts": [
+   {
+    "fact": "Has a Greek section on its menu, including spanakopita and souvlaki",
+    "source": "https://www.yellowpages.com/stamford-ct/mip/pine-hill-deli-grill-511675976/menu",
+    "kind": "menu listing"
+   }
+  ],
+  "picture": "A round pan of golden spinach pie, already cut into triangles, as a wide spatula lifts out the first piece and flakes of pastry scatter.",
+  "colors": "fresh green and gold on a cream surface",
+  "done": true
+ },
+ "438456816": {
+  "name": "Rinaldi's Deli Grill",
+  "facts": [
+   {
+    "fact": "Known for giant wedges, the local word for long sandwiches",
+    "source": "http://www.rinaldisdeliandgrill.net/",
+    "kind": "official site"
+   },
+   {
+    "fact": "Open since 2000, with a hot food bar",
+    "source": "http://www.rinaldisdeliandgrill.net/",
+    "kind": "official site"
+   }
+  ],
+  "picture": "An enormously long sandwich runs the whole length of a counter and shrinks into the distance, while a worker near the far end cuts it into sections with a long knife.",
+  "colors": "burnt orange counter and dark green walls",
+  "done": true
+ },
+ "354572866": {
+  "name": "Research Park Deli",
+  "facts": [
+   {
+    "fact": "Opens at 6 am on weekdays",
+    "source": "http://researchparkdeli.com/",
+    "kind": "official site"
+   },
+   {
+    "fact": "Its breakfast burrito has egg, chili, ham and cheese",
+    "source": "http://researchparkdeli.com/sandwich-menu",
+    "kind": "official site"
+   }
+  ],
+  "picture": "Just before sunrise, a short line of early commuters in coats waits at a bright deli counter, and the first in line reaches for a foil-wrapped burrito and a plain paper cup of coffee.",
+  "colors": "deep teal exterior with an amber interior",
+  "done": true
+ },
+ "431061758": {
+  "name": "Kalo's Cafe",
+  "facts": [
+   {
+    "fact": "Across from Mill River Park",
+    "source": "https://kaloscafe.net",
+    "kind": "official site"
+   },
+   {
+    "fact": "Serves breakfast and lunch, Monday to Friday",
+    "source": "https://kaloscafe.net",
+    "kind": "official site"
+   }
+  ],
+  "picture": "Two friends stroll along a tree-lined park path beside a small river, sharing a paper bag of breakfast and holding plain coffee cups.",
+  "colors": "leaf green and pale gold",
+  "done": true
+ },
+ "1009556415": {
+  "name": "Corbo's Southside Deli",
+  "facts": [
+   {
+    "fact": "Run by family and close friends",
+    "source": "http://www.corbosdeli.com/",
+    "kind": "official site"
+   },
+   {
+    "fact": "Offers curbside pickup, sandwiches and salads",
+    "source": "http://www.corbosdeli.com/",
+    "kind": "official site"
+   }
+  ],
+  "picture": "On a sunny sidewalk, a smiling deli worker leans toward a car window and passes a large plain paper bag to the driver, with a loaf of bread poking out of the top.",
+  "colors": "terracotta brick wall and a dark green car",
+  "done": true
+ },
+ "774518551": {
+  "name": "Mish Mosh",
+  "facts": [
+   {
+    "fact": "Chicken cutlet sandwich with prosciutto, roasted peppers, broccoli rabe and fresh mozzarella",
+    "source": "https://www.allmenus.com/ct/stamford/437424-mish-mosh/menu/",
+    "kind": "menu listing"
+   }
+  ],
+  "picture": "Two friends pull apart the halves of one overstuffed crispy chicken cutlet sandwich, with melted mozzarella stretching between the pieces and greens and red pepper peeking out.",
+  "colors": "warm cream and burnt orange",
+  "done": true
+ },
+ "129638916": {
+  "name": "Moejoes Deli and Grill",
+  "facts": [
+   {
+    "fact": "Its Spanish breakfast has fried eggs, fresh salsa, avocado, rice and beans, and corn tortillas",
+    "source": "http://places.singleplatform.com/moejoes-deli-and-grill/menu",
+    "kind": "menu listing"
+   },
+   {
+    "fact": "Also serves sweet plantains and tostones",
+    "source": "http://places.singleplatform.com/moejoes-deli-and-grill/menu",
+    "kind": "menu listing"
+   }
+  ],
+  "picture": "Over a cook's shoulder, a wide flat griddle holds two sizzling eggs, warming corn tortillas and caramelized slices of sweet plantain, as a spatula slides under one egg.",
+  "colors": "charcoal and dark teal with yellow and orange accents",
+  "done": true
+ },
+ "863269934": {
+  "name": "Tikal Deli",
+  "facts": [
+   {
+    "fact": "Guatemalan home cooking, made fresh every morning",
+    "source": "https://tikaldelict.com/",
+    "kind": "official site"
+   },
+   {
+    "fact": "Makes tamales chapines",
+    "source": "https://tikaldelict.com/",
+    "kind": "official site"
+   }
+  ],
+  "picture": "A family gathers standing around a kitchen table as a grandmother unfolds the green leaf wrapping from a steaming tamal, with more wrapped bundles piled in a basket.",
+  "colors": "rich leaf green with terracotta walls",
+  "done": true
+ },
+ "451050523": {
+  "name": "Purple Stars Deli And Catering",
+  "facts": [
+   {
+    "fact": "Praised for its Portuguese custard tarts, pastéis de nata",
+    "source": "https://www.restaurantji.com/ct/stamford/purple-stars-deli-and-catering-/",
+    "kind": "other listing"
+   },
+   {
+    "fact": "Opens at 6 am",
+    "source": "https://www.yelp.com/biz/purple-stars-deli-stamford",
+    "kind": "other listing"
+   }
+  ],
+  "picture": "Rows of small round custard tarts with caramel-spotted tops fill a dark baking tray in a neat repeating pattern, with one tart missing and a hand dusting cinnamon from above.",
+  "colors": "golden yellow on charcoal, with a deep wine red cloth",
+  "done": true
+ },
+ "1513152165": {
+  "name": "Rafa's Deli and Grocery",
+  "facts": [
+   {
+    "fact": "Neighborhood grocery that also sells beef empanadas and hot chicken",
+    "source": "https://www.mapquest.com/us/connecticut/rafas-deli-grocery-267718462",
+    "kind": "other listing"
+   }
+  ],
+  "picture": "In a narrow corner grocery with shelves of fruit and pantry goods, a shopper holding a basket points at golden empanadas in a small heated glass case while the shopkeeper reaches in with tongs.",
+  "colors": "dark green shelves with bright orange fruit",
+  "done": true
+ },
+ "1133441233": {
+  "name": "European Deli",
+  "facts": [
+   {
+    "fact": "Sausage plate with bratwurst, knackwurst or Polish sausage, hot potato salad, sauerkraut and mustard",
+    "source": "https://www.allmenus.com/ct/stamford/667873-european-deli/menu/",
+    "kind": "menu listing"
+   }
+  ],
+  "picture": "One diner sits alone at a small window table, spreading mustard on a grilled sausage beside a mound of sauerkraut and warm potato salad, rain on the glass.",
+  "colors": "muted teal and gray with a mustard yellow accent",
+  "done": true
+ },
+ "1701378370": {
+  "name": "Warsaw Deli",
+  "facts": [
+   {
+    "fact": "Sells many kinds of smoked kielbasa and Polish groceries",
+    "source": "https://warsaw-deli.wheree.com/",
+    "kind": "other listing"
+   },
+   {
+    "fact": "Also known for pierogi",
+    "source": "https://www.atly.com/location/WarsawDeli1",
+    "kind": "other listing"
+   }
+  ],
+  "picture": "Strings of smoked sausages in different shapes hang in a row from a rail like a curtain, with round loaves of dark rye stacked below, while a customer looks up choosing one.",
+  "colors": "deep wine red and brown with cream walls",
+  "done": true
+ },
+ "1198079906": {
+  "name": "Bukovina Ukranian & Russian Deli",
+  "facts": [
+   {
+    "fact": "Ukrainian and Russian deli selling European bread, cakes and hot platters",
+    "source": "https://www.mapquest.com/us/connecticut/bukovina-ice-cream-deli-21168862",
+    "kind": "other listing"
+   },
+   {
+    "fact": "Customers mention stuffed cabbage, pickled vegetables, pelmeni and honey cake",
+    "source": "https://www.restaurantji.com/ct/stamford/bukovina-ice-cream-and-deli-/",
+    "kind": "other listing"
+   }
+  ],
+  "picture": "A festive shared table seen from above, covered with small dishes: dumplings with dill, stuffed cabbage rolls, pickled tomatoes and cucumbers, dark bread and a slice of many-layered honey cake, as several hands reach in from the edges.",
+  "colors": "forest green tablecloth with red and gold food",
+  "done": true
+ },
+ "1545550532": {
+  "name": "Uncle's Deli",
+  "facts": [
+   {
+    "fact": "Marked closed on Yelp and Tripadvisor. The website is for their Darien deli",
+    "source": "https://www.yelp.com/biz/uncles-deli-stamford-stamford",
+    "kind": "other listing"
+   }
+  ],
+  "hold": "It looks closed. I hid it from the app."
+ },
+ "1051038077": {
+  "name": "Club Sandwich of Stamford",
+  "facts": [
+   {
+    "fact": "The website on file is for Club Sandwich in New Canaan, not Stamford",
+    "source": "http://clubsandwichonline.com/",
+    "kind": "official site"
+   },
+   {
+    "fact": "The downtown Stamford guide lists a different restaurant, ZAZA, at 122 Broad Street",
+    "source": "https://stamford-downtown.com/explore/",
+    "kind": "other listing"
+   }
+  ],
+  "hold": "It may no longer be there. Please check before we make a cover."
+ },
+ "115908581": {
+  "name": "Colony Grill- Stamford",
+  "why": "the original hot oil bar pie, a crisp, spicy, thin pizza served in an old neighborhood tavern",
+  "facts": [
+   {
+    "fact": "Home of the original hot oil bar pie, since 1935",
+    "source": "https://colonygrill.com",
+    "kind": "official site"
+   }
+  ],
+  "picture": "Glistening red chili oil drizzles from a spoon onto a whole round bar pizza with a very thin, crisp crust and bubbling cheese right to the edge. It sits on a metal tray on the dark wooden bar of an old tavern, with two friends laughing on stools behind it.",
+  "colors": "chili red, molten gold, dark walnut and bottle green"
+ },
+ "1180002514": {
+  "name": "Lucky's Classic Burger & Malt Shop",
+  "why": "the fun of a 1950s malt shop, with red booths, tabletop jukeboxes and thick milkshakes",
+  "facts": [
+   {
+    "fact": "1950s-style malt shop with red booths, tabletop jukeboxes and milkshakes",
+    "source": "https://luckysclassic.com/",
+    "kind": "official site"
+   }
+  ],
+  "picture": "A couple on a date leans in to share one tall milkshake with two straws in a shiny red booth at a 1950s malt shop. A small chrome jukebox glows on their table, and a long soda counter with round stools stretches behind them at night.",
+  "colors": "cherry red, mint green, warm chrome and midnight blue"
+ },
+ "210651017": {
+  "name": "Sign of the Whale",
+  "why": "rooftop drinks with friends by the harbor on a warm evening",
+  "facts": [
+   {
+    "fact": "Rooftop bar and lounge at Harbor Point",
+    "source": "https://ctvisit.com/listings/sign-whale",
+    "kind": "other listing"
+   }
+  ],
+  "picture": "Friends relax with cocktails on low sofas at a lively rooftop bar at sunset, under strings of warm lights. Beyond the railing, sailboat masts and harbor water catch the last glow of the sky.",
+  "colors": "coral, amber, plum and deep teal"
+ },
+ "1429062112": {
+  "name": "Layla's Falafel",
+  "why": "fresh homemade falafel from a friendly family kitchen",
+  "facts": [
+   {
+    "fact": "Family-owned, with homemade falafel. The menu calls falafel a must for first-timers",
+    "source": "https://www.laylasfalafel.com/menus",
+    "kind": "official site"
+   }
+  ],
+  "picture": "Creamy tahini pours over a toasted wrap packed with golden, crunchy falafel, tomato, cucumber and fresh herbs, held in two hands. Behind it, a busy little kitchen counter is crowded with bowls of hummus and bright salads.",
+  "colors": "golden brown, olive, fresh herb green and tomato red",
+  "all_locations": true
+ },
+ "665743468": {
+  "name": "Donut Delight",
+  "why": "big, fresh honey-dipped donuts and a hot coffee to start the day",
+  "facts": [
+   {
+    "fact": "Known for honey-dipped donuts",
+    "source": "https://wanderlog.com/place/details/3715208/donut-delight",
+    "kind": "other listing"
+   },
+   {
+    "fact": "Its shops use purple",
+    "source": "https://www.stamfordadvocate.com/business/article/Donut-Delight-opens-Summer-Street-store-12723513.php",
+    "kind": "other listing"
+   }
+  ],
+  "picture": "Big, glossy honey-dipped donuts are piled high on a tray, with honey glaze dripping off the edges, beside a steaming cup of coffee. Behind them, early risers line up at a cozy donut counter just before sunrise.",
+  "colors": "honey gold, soft purple, cream and coffee brown",
+  "all_locations": true
+ }
+}
